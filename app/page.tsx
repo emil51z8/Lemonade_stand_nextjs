@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import citron from "@/app/img/citron.png";
+import citron from "@/app/icon.png";
 import { useAppDispatch, useAppSelector } from "@/redux/hooks";
 import { sellLemonade, buyLemons } from "@/redux/profitSlice";
 import NavBar from "@/navigation/NavBar";
