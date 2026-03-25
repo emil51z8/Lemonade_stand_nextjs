@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  basePath: "/Lemonade_stand_nextjs",
+  assetPrefix: "/Lemonade_stand_nextjs/",
+  trailingSlash: true,
 };
 
 export default nextConfig;
